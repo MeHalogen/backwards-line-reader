@@ -1,6 +1,6 @@
 {
   "name": "backwards-line-reader",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Memory-efficient reverse line-by-line file reader supporting promises and async iterators.",
   "type": "module",
   "main": "./dist/index.js",
@@ -29,5 +29,13 @@
   "devDependencies": {
     "typescript": "^5.8.0",
     "vitest": "^3.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeHalogen/backwards-line-reader.git"
+  },
+  "homepage": "https://github.com/MeHalogen/backwards-line-reader#readme",
+  "bugs": {
+    "url": "https://github.com/MeHalogen/backwards-line-reader/issues"
   }
 }
